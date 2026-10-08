@@ -224,7 +224,7 @@
   <header>
     <p class="eyebrow">Creche canina diurna · Portimão</p>
     <h1>Founders Club — os primeiros <em>16 cães</em> da vila.</h1>
-    <p class="lede">Para os tutores que confiam em nós desde o primeiro dia: condições que nunca mais vão voltar, e prioridade para sempre.</p>
+    <p class="lede">Para os tutores que confiam em nós desde o primeiro dia: condições que nunca mais vão voltar.</p>
   </header>
 
   <div class="placas-bloco">
@@ -247,9 +247,8 @@
       <p class="price">279€ <span>/mês</span></p>
       <ul>
         <li>Preço permanente enquanto o plano estiver ativo</li>
-        <li>−20% no Grooming &amp; Spa, para sempre</li>
-        <li>Prioridade absoluta de marcação</li>
-        <li>Isenção do preço de verão</li>
+        <li>−20% nos serviços de Grooming</li>
+        <li>Kit Founders de boas-vindas</li>
       </ul>
     </div>
     <div class="plan">
@@ -259,19 +258,17 @@
       <p class="price">199€ <span>/mês</span></p>
       <ul>
         <li>Preço permanente enquanto o plano estiver ativo</li>
-        <li>−10% no Grooming &amp; Spa e vaga garantida</li>
-        <li>Isenção do preço de verão (julho e agosto)</li>
+        <li>−10% nos serviços de Grooming</li>
         <li>Kit Founders de boas-vindas</li>
       </ul>
     </div>
   </div>
 
-  <p class="fine">O preço acompanha-te enquanto o plano estiver ativo. Se cancelares, a vaga passa a quem está à espera — e não volta atrás. Sujeito a avaliação comportamental aprovada.</p>
+  <p class="fine">O preço acompanha-te enquanto o plano estiver ativo. Se cancelares, a vaga passa a quem está à espera — e não volta atrás. Sujeito a avaliação comportamental aprovada. Não acumulável com outras campanhas.</p>
 
   <div class="form-card">
     <h3>Reserva a vaga do <em>teu cão</em></h3>
     <p class="form-sub">Um minuto a preencher. A avaliação comportamental é gratuita e não te compromete a nada.</p>
-    <p class="vaga-nota" id="vaga-nota"></p>
 
     <form id="f" novalidate>
       <div class="row">
@@ -391,9 +388,7 @@ function desenhar(lista, alvo, plano){
         escolhida = {plano:plano, n:v.n};
         form.elements['plano'].value = (plano === '5 dias')
           ? 'Founder 5 dias — 279€' : 'Founder Flex 3 dias — 199€';
-        document.getElementById('vaga-nota').textContent =
-          'Vaga ' + v.n + ' · Founder ' + plano;
-        document.querySelector('.form-card').scrollIntoView({behavior:'smooth', block:'start'});
+        (function(){var c=document.querySelector('.form-card');window.scrollTo({top:c.getBoundingClientRect().top+window.scrollY-20,behavior:'smooth'});})();
       });
     }
     grid.appendChild(b);
