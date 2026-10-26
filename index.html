@@ -15,7 +15,7 @@
 <title>Vila Canina — Creche Canina & SPA em Portimão</title>
 <meta name="description" content="Creche canina diurna em Portimão, Algarve. Dias inteiros de brincadeira em parques exteriores, grupos por porte e temperamento, banho & tosquia. Dias úteis, 7h30–19h. Avaliação comportamental gratuita.">
 <meta property="og:title" content="Vila Canina — Creche Canina & SPA em Portimão">
-<meta property="og:description" content="Creche canina diurna e spa em Portimão. Sem pernoita, só dias bem passados. Abrimos em breve em Portimão.">
+<meta property="og:description" content="Creche canina diurna e spa em Portimão. Sem pernoita, só dias bem passados. Abrimos a 30 de outubro em Portimão.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_PT">
 <meta property="og:url" content="https://vilacanina.com/">
@@ -62,7 +62,9 @@ img{max-width:100%}
   [data-screen-label="Header"] nav[aria-label="Menu móvel"]{top:60px!important}
   [data-mq="eyebrow-line"]{display:none!important}
   [data-mq="hero-ctas"]{margin-top:28px!important}
-  [data-mq="hero-ctas"] > a{width:100%;justify-content:center}
+  [data-mq="hero-ctas"] > a{font-size:15.5px!important;padding:15px 18px!important;gap:8px!important;max-width:100%}
+  [data-mq="hero-ctas"] > a svg{display:none!important}
+  [data-mq="hero-ctas"] > a [data-i18n="hero_cta1_tag"]{font-size:10px!important;padding:4px 8px!important;letter-spacing:.1em!important}
   h1{font-size:clamp(30px,8.5vw,38px)!important}
   h2{font-size:clamp(26px,7vw,32px)!important}
   [data-screen-label="Hero"]{padding-top:40px!important;padding-bottom:48px!important}
@@ -79,6 +81,7 @@ img{max-width:100%}
   [data-screen-label="Faixa de confiança"] > div,
   [data-screen-label="Footer"] > div{padding-left:18px!important;padding-right:18px!important}
 }
+@media(max-width:360px){[data-mq="hero-ctas"] > a [data-i18n="hero_cta1"]{white-space:normal!important}}
 @media(min-width:1600px){
   [data-screen-label] > div{max-width:1240px}
 }
@@ -147,7 +150,7 @@ a{color:#4A3423}a:hover{color:#6B4A32}
       <button data-act="lang" aria-label="Mudar idioma / Change language" style="display:inline-flex;align-items:center;gap:6px;background:none;border:1.5px solid rgba(74,52,35,.25);border-radius:999px;padding:7px 14px;font-family:'Karla',sans-serif;font-size:12.5px;font-weight:700;letter-spacing:.08em;color:#4A3423;cursor:pointer;transition:border-color .15s" class="vh3">
         <span id="lang-pt">PT</span><span style="opacity:.35">·</span><span id="lang-en" style="opacity:.45">EN</span>
       </button>
-      <a data-mq="nav-cta" data-i18n="nav_cta" href="https://wa.me/351939471593?text=Ol%C3%A1!%20Quero%20reservar%20a%20avalia%C3%A7%C3%A3o%20do%20meu%20c%C3%A3o%20%F0%9F%90%BE" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;background:#4A3423;color:#FDFBF7;box-shadow:0 8px 24px rgba(74,52,35,.25);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh4">Reservar avaliação (BREVEMENTE)</a>
+      <a data-mq="nav-cta" data-i18n="nav_cta" href="https://wa.me/351939471593?text=Ol%C3%A1!%20Quero%20reservar%20a%20avalia%C3%A7%C3%A3o%20do%20meu%20c%C3%A3o%20%F0%9F%90%BE" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;padding:11px 22px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;background:#4A3423;color:#FDFBF7;box-shadow:0 8px 24px rgba(74,52,35,.25);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh4">Reservar avaliação</a>
       <button data-mq="burger" data-act="menu" aria-label="Menu" style="display:none;align-items:center;justify-content:center;width:44px;height:44px;background:none;border:1.5px solid rgba(74,52,35,.25);border-radius:12px;color:#4A3423;cursor:pointer">
         <span id="burger-x" style="display:none">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"></path></svg>
@@ -170,7 +173,7 @@ a{color:#4A3423}a:hover{color:#6B4A32}
       <a href="#sobre" data-act="closeMenu" data-i18n="nav_sobre" style="text-decoration:none;font-size:18px;font-weight:600;padding:15px 4px;border-bottom:1px solid rgba(74,52,35,.08)">Sobre nós</a>
       <a href="#faq" data-act="closeMenu" data-i18n="faq_eyebrow" style="text-decoration:none;font-size:18px;font-weight:600;padding:15px 4px;border-bottom:1px solid rgba(74,52,35,.08)">Dúvidas frequentes</a>
       <a href="#contacto" data-act="closeMenu" data-i18n="cont_eyebrow" style="text-decoration:none;font-size:18px;font-weight:600;padding:15px 4px;border-bottom:1px solid rgba(74,52,35,.08)">Contactos</a>
-      <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Quero%20reservar%20a%20avalia%C3%A7%C3%A3o%20do%20meu%20c%C3%A3o%20%F0%9F%90%BE" target="_blank" rel="noopener" data-i18n="nav_cta" style="margin-top:18px;display:inline-flex;align-items:center;justify-content:center;padding:15px 28px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:#4A3423;color:#FDFBF7">Reservar avaliação (BREVEMENTE)</a>
+      <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Quero%20reservar%20a%20avalia%C3%A7%C3%A3o%20do%20meu%20c%C3%A3o%20%F0%9F%90%BE" target="_blank" rel="noopener" data-i18n="nav_cta" style="margin-top:18px;display:inline-flex;align-items:center;justify-content:center;padding:15px 28px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:#4A3423;color:#FDFBF7">Reservar avaliação</a>
     </nav>
   </div>
 </header>
@@ -188,29 +191,22 @@ a{color:#4A3423}a:hover{color:#6B4A32}
   <div style="max-width:1120px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(40px,6vw,64px);align-items:center;position:relative">
     <div data-reveal="">
       <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#C09A4F;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="hero_eyebrow">Creche canina diurna · Portimão</span><span data-mq="eyebrow-line" style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span></span>
+      <span data-i18n="hero_note_b" style="display:inline-block;margin-top:18px;font-size:13px;font-weight:700;color:#4A3423;background:rgba(192,154,79,.18);border:1px solid rgba(192,154,79,.45);border-radius:999px;padding:6px 14px">Abertura a 30 de outubro</span>
       <h1 data-i18n="hero_h1" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(36px,5.2vw,62px);margin:22px 0 20px">A vila onde <em style="color:#6B4A32">cada cão é rei.</em></h1>
       <p data-i18n="hero_lead" style="font-size:clamp(17px,2vw,19px);max-width:46ch;color:rgba(74,52,35,.85);margin:0">Brincadeira ao ar livre nos parques exteriores, grupos divididos por energia e temperamento, e rotinas de descanso. Ao longo do dia, pode acompanhar tudo através das fotos que partilhamos nas nossas redes sociais.</p>
-      <div data-mq="hero-ctas" style="display:flex;gap:14px;margin-top:36px;flex-wrap:wrap">
-        <a href="founders.html" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;background:#4A3423;color:#FDFBF7;box-shadow:0 8px 24px rgba(74,52,35,.25);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh5">
-          <span data-i18n="hero_cta1">Garantir vaga Founders</span>
+      <div style="max-width:46ch;display:grid;justify-items:center">
+      <div data-mq="hero-ctas" style="display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;justify-content:center">
+        <a href="founders.html" style="display:inline-flex;align-items:center;gap:12px;padding:17px 30px 17px 34px;border-radius:999px;font-weight:700;font-size:17px;text-decoration:none;letter-spacing:.02em;background:#C09A4F;color:#4A3423;box-shadow:0 10px 28px rgba(138,106,47,.35);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh5">
+          <span data-i18n="hero_cta1" style="white-space:nowrap">Garantir vaga Founders</span>
+          <span data-i18n="hero_cta1_tag" style="white-space:nowrap;font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;background:#4A3423;color:#F6F1E7;border-radius:999px;padding:5px 10px">16 vagas</span>
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M5 12h13"></path><path d="M12 5l7 7-7 7"></path></svg>
         </a>
-        <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Quero%20reservar%20a%20avalia%C3%A7%C3%A3o%20do%20meu%20c%C3%A3o%20%F0%9F%90%BE" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;border:1.5px solid #4A3423;color:#4A3423;transition:transform .55s var(--spring),background .3s ease" class="vh6">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7-3.9-3.4-4-3.6-.8-1.1-.8-2.1.5-1.5.7-1.7.4-.3.6-.3h.4c.2 0 .4 0 .5.4l.8 1.9c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6a7.4 7.4 0 0 0 1.4 1.7 6.7 6.7 0 0 0 2 1.2c.2.1.4.1.6-.1l.6-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3a2 2 0 0 1 0 1Z"></path></svg>
-          <span data-i18n="hero_cta2" style="text-align:center">Reservar avaliação<br>(BREVEMENTE)</span>
-        </a>
       </div>
-      <div style="margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:18px;padding:18px 22px;border:1px solid rgba(192,154,79,.45);border-radius:16px;background:rgba(192,154,79,.09);max-width:52ch">
-        <div style="display:grid;gap:4px">
-          <span data-i18n="hero_found_t" style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#8A6A2F">Founders Club · 16 vagas</span>
-          <span style="font-size:14.5px;color:rgba(74,52,35,.8)"><span data-i18n="hero_found_b">A partir de <b>199€/mês</b>: preço fixo e desconto no serviço de grooming enquanto o plano estiver ativo. Sujeito a avaliação comportamental aprovada.</span></span>
-        </div>
-        <a href="founders.html" data-i18n="hero_found_cta" style="font-size:14px;font-weight:700;color:#8A6A2F;text-decoration:none;border-bottom:1.5px solid rgba(138,106,47,.4);transition:color .15s,border-color .15s" class="vh7">Ver as vagas</a>
+      <p style="margin:18px 0 0;font-size:14.5px;color:#4A3423;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px"><span data-i18n="hero_more_date" style="font-weight:700">Inscrições até 30 de novembro</span><span aria-hidden="true" style="color:#C09A4F">·</span><a href="#founders" data-i18n="hero_more" style="color:#8A6A2F;font-weight:700;text-decoration:none;border-bottom:1.5px solid rgba(138,106,47,.4)">Ver condições ↓</a></p>
       </div>
-      <p style="margin:18px 0 0;font-size:14px;color:rgba(74,52,35,.65)"><strong data-i18n="hero_note_b" style="color:#4A3423">Abrimos em breve.</strong> <a href="#inscricoes" data-i18n="hero_cta2" style="color:rgba(74,52,35,.75);font-weight:600">Como funciona a inscrição</a></p>
     </div>
     <div data-reveal="" data-reveal-delay="150" style="position:relative;border-radius:260px 260px 22px 22px;overflow:hidden;border:1px solid rgba(192,154,79,.35);box-shadow:0 30px 60px rgba(74,52,35,.14);max-width:400px;width:100%;height:min(72vh,520px);margin:0 auto;justify-self:center">
-      <img src="fotos/opt-hero-dog.jpg" alt="Cão a brincar no parque exterior da Vila Canina, em Portimão" width="400" height="520" fetchpriority="high" decoding="async" style="display:block;width:100%;height:520px;object-fit:cover">
+      <img src="fotos/hero-vila.jpg" alt="Cão feliz com peitoral cor-de-rosa na relva da Vila Canina" width="1638" height="2048" fetchpriority="high" decoding="async" style="display:block;width:100%;height:520px;object-fit:cover;object-position:center 30%">
       <div aria-hidden="true" style="position:absolute;left:0;right:0;bottom:0;height:55%;background:linear-gradient(to top,rgba(74,52,35,.82),rgba(74,52,35,0));pointer-events:none"></div>
       <div style="position:absolute;left:0;right:0;bottom:0;padding:0 30px 32px;text-align:center;pointer-events:none">
         
@@ -220,43 +216,117 @@ a{color:#4A3423}a:hover{color:#6B4A32}
   </div>
 </section>
 
-<!-- ============ FAIXA ============ -->
-<div data-screen-label="Faixa de confiança" style="background:#4A3423;color:#F6F1E7;padding:20px 0">
-  <div data-mq="faixa" style="max-width:1120px;margin:0 auto;padding:0 24px;column-gap:24px">
-    <div style="display:flex;align-items:center;justify-content:center;gap:11px;padding:4px 12px">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D9BE8C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4.5"></path></svg>
-      <span data-i18n="faixa_1" style="font-size:13.5px;letter-spacing:.02em;font-weight:600;color:rgba(246,241,231,.92)">Avaliação comportamental obrigatória</span>
-    </div>
-    <div style="display:flex;align-items:center;justify-content:center;gap:11px;padding:4px 12px">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D9BE8C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M12 21v-4M12 3l5 6h-2.5l3.5 5h-12l3.5-5H7z"></path></svg>
-      <span data-i18n="faixa_2" style="font-size:13.5px;letter-spacing:.02em;font-weight:600;color:rgba(246,241,231,.92)">+200 m² de parques exteriores</span>
-    </div>
-    <div style="display:flex;align-items:center;justify-content:center;gap:11px;padding:4px 12px">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D9BE8C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 8a2 2 0 0 1 2-2h1l1.2-1.5h5.6L15 6h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"></path><circle cx="12" cy="12.5" r="3.2"></circle></svg>
-      <span data-i18n="faixa_3" style="font-size:13.5px;letter-spacing:.02em;font-weight:600;color:rgba(246,241,231,.92)">Fotos do dia nas redes sociais</span>
-    </div>
-    <div style="display:flex;align-items:center;justify-content:center;gap:11px;padding:4px 12px">
-      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#D9BE8C" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><path d="M4 12h16v2a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM4 12V5a2 2 0 0 1 4 0M7 21l-1 1M17 21l1 1"></path></svg>
-      <span data-i18n="faixa_4" style="font-size:13.5px;letter-spacing:.02em;font-weight:600;color:rgba(246,241,231,.92)">Grooming</span>
-    </div>
-  </div>
-</div>
+<!-- ============ FOUNDERS ============ -->
 
-<!-- ============ SERVIÇOS ============ -->
-<section id="galeria" data-screen-label="Galeria" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8">
+<section id="founders" data-screen-label="Founders Club" style="padding:clamp(64px,9vw,96px) 0;background:#4A3423;color:#F6F1E7;border-top:3px solid #C09A4F;border-bottom:3px solid #C09A4F;box-shadow:inset 0 6px 0 #4A3423,inset 0 -6px 0 #4A3423,inset 0 7px 0 #C09A4F,inset 0 -7px 0 #C09A4F">
   <div style="max-width:1120px;margin:0 auto;padding:0 24px">
     <div data-reveal="">
-      <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#C09A4F;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="gal_eyebrow">A vila em imagens</span><span style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span></span>
-      <h2 data-i18n="gal_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,3.6vw,44px);margin:18px 0 14px">Momentos do dia-a-dia.</h2>
-      <p data-i18n="gal_intro" style="max-width:58ch;color:rgba(74,52,35,.8);margin:0">A vila a ganhar forma, com fotos atualizadas à medida que a obra avança e chegam os primeiros <strong>patudos</strong>.</p>
+      <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#D9BE8C;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="found_eyebrow">INSCRIÇÕES FOUNDERS CLUB</span><span style="height:1px;width:48px;background:rgba(217,190,140,.5);display:inline-block;flex:none"></span></span>
+      <h2 data-i18n="found_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;color:#F6F1E7;font-size:clamp(30px,3.6vw,44px);margin:18px 0 14px;max-width:22ch">Founders Club — 16 vagas com condições de fundador.</h2>
+      <p data-i18n="found_intro" style="color:rgba(246,241,231,.8);max-width:58ch;margin:0">Para os tutores que confiam em nós desde o primeiro dia: condições que nunca mais vão voltar.</p>
+      <div style="display:inline-flex;align-items:center;gap:9px;margin-top:22px;background:#D9BE8C;color:#4A3423;border-radius:999px;padding:8px 16px;font-size:14.5px;font-weight:700"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#4A3423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none"><rect x="4" y="5" width="16" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg><span data-i18n="found_date">Inscrições até 30 de novembro ou até esgotarem as 16 vagas</span></div>
     </div>
-    <div data-reveal="" style="margin-top:52px;border-radius:200px 200px 22px 22px;border:1.5px dashed rgba(192,154,79,.55);background:#F6F1E7;min-height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:48px 24px;text-align:center">
-      <span style="height:1px;width:48px;background:#D9BE8C;display:block"></span>
-      <p data-i18n="gal_soon" style="font-family:'Playfair Display',serif;font-style:italic;font-weight:500;font-size:clamp(30px,4vw,44px);color:#6B4A32;margin:0;letter-spacing:.02em">Brevemente</p>
-      <span style="height:1px;width:48px;background:#D9BE8C;display:block"></span>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px;margin-top:52px">
+      <div data-reveal="" data-reveal-delay="140" style="border:1px solid rgba(217,190,140,.4);border-radius:18px;padding:36px 32px;background:rgba(253,251,247,.04);transition:transform .7s var(--spring),border-color .35s ease" class="vh12">
+        <span data-i18n="found_tag2" style="display:inline-block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#4A3423;background:#D9BE8C;border-radius:999px;padding:6px 14px;margin-bottom:18px">8 vagas</span>
+        <h3 data-i18n="found2_h3" style="font-family:'Playfair Display',serif;font-weight:500;color:#F6F1E7;font-size:26px;margin:0 0 6px">Founder Flex — 3 dias</h3>
+        <p data-i18n="found2_sub" style="font-size:14px;color:#D9BE8C;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px">Três dias fixos por semana</p>
+        <div style="display:flex;align-items:baseline;gap:8px;margin:0 0 12px"><span style="font-family:'Playfair Display',serif;font-size:38px;line-height:1;color:#F6F1E7">199€</span><span data-i18n="found_permes2" style="font-size:14px;color:rgba(246,241,231,.65);font-weight:600">/mês</span></div>
+        <p data-i18n="found2_poupa" style="display:inline-block;margin:0 0 18px;font-size:13px;font-weight:700;color:#4A3423;background:#D9BE8C;border-radius:8px;padding:5px 11px">Poupa 16€/mês · 192€/ano</p>
+        <ul style="list-style:none;display:grid;gap:10px;margin:0;padding:0">
+          <li data-i18n="found2_li1" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Preço permanente*</li>
+          <li data-i18n="found2_li2" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position: absolute; left: 0px; top: 8px; width: 14px; height: 2px; background: rgb(192, 154, 79);"></span>10% nos serviços de Grooming*</li>
+          <li data-i18n="found2_li4" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Kit Founders de boas-vindas</li>
+        </ul>
+      </div>
+      <div data-reveal="" style="border:1px solid rgba(217,190,140,.4);border-radius:18px;padding:36px 32px;background:rgba(253,251,247,.04);transition:transform .7s var(--spring),border-color .35s ease" class="vh12">
+        <span data-i18n="found_tag1" style="display:inline-block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#4A3423;background:#D9BE8C;border-radius:999px;padding:6px 14px;margin-bottom:18px">8 vagas</span>
+        <h3 data-i18n="found1_h3" style="font-family:'Playfair Display',serif;font-weight:500;color:#F6F1E7;font-size:26px;margin:0 0 6px">Founder - 5 dias</h3>
+        <p data-i18n="found1_sub" style="font-size:14px;color:#D9BE8C;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px">Para o cão que vem todos os dias</p>
+        <div style="display:flex;align-items:baseline;gap:8px;margin:0 0 12px"><span style="font-family:'Playfair Display',serif;font-size:38px;line-height:1;color:#F6F1E7">279€</span><span data-i18n="found_permes" style="font-size:14px;color:rgba(246,241,231,.65);font-weight:600">/mês</span></div>
+        <p data-i18n="found1_poupa" style="display:inline-block;margin:0 0 18px;font-size:13px;font-weight:700;color:#4A3423;background:#D9BE8C;border-radius:8px;padding:5px 11px">Poupa 21€/mês · 252€/ano</p>
+        <ul style="list-style:none;display:grid;gap:10px;margin:0;padding:0">
+          <li data-i18n="found1_li1" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Preço permanente*</li>
+          <li data-i18n="found1_li2" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position: absolute; left: 0px; top: 8px; width: 14px; height: 2px; background: rgb(192, 154, 79);"></span>20% nos serviços de Grooming*</li>
+          <li data-i18n="found1_li4" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Kit Founders de boas-vindas</li>
+        </ul>
+      </div>
+    </div>
+    <div data-reveal="" style="margin-top:48px;text-align:center">
+      <a href="founders.html" data-i18n="found_cta" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;background:#C09A4F;color:#4A3423;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh13">Quero garantir a minha vaga</a>
+      <p data-i18n="found_disc" style="margin:16px 0 0;font-size:13px;color:rgba(246,241,231,.55)">Inscrições até 30 de novembro ou até esgotarem as 16 vagas. As vagas são atribuídas por ordem de inscrição e confirmadas após avaliação comportamental aprovada. Não acumulável com outras campanhas.<br>*Condições aplicáveis enquanto o plano estiver ativo.</p>
     </div>
   </div>
 </section>
+
+
+<!-- ============ HORÁRIOS & PREÇOS ============ -->
+<section id="precos" data-screen-label="Horários e preços" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px">
+    <div data-reveal="">
+      <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#C09A4F;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="precos_eyebrow">Horários &amp; preços creche</span><span style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span></span>
+      <h2 data-i18n="precos_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,3.6vw,44px);margin:18px 0 20px">Preço simples, sem surpresas.</h2>
+      <span style="display:inline-flex;align-items:center;gap:10px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:999px;padding:10px 22px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#6B4A32"><svg width="15" height="15" viewBox="0 0 40 40" fill="#C09A4F" aria-hidden="true" style="flex:none"><g><ellipse cx="12" cy="11" rx="4" ry="5"></ellipse><ellipse cx="28" cy="11" rx="4" ry="5"></ellipse><ellipse cx="5" cy="21" rx="3.5" ry="4.5"></ellipse><ellipse cx="35" cy="21" rx="3.5" ry="4.5"></ellipse><path d="M20 18c6 0 11 5 11 10 0 4-3 7-7 7-1.5 0-2.8-.5-4-.5s-2.5.5-4 .5c-4 0-7-3-7-7 0-5 5-10 11-10z"></path></g></svg><span data-i18n="precos_horario">Dias úteis · 7h30–19h · Sem pernoita</span></span>
+      <p data-i18n="precos_incluido" style="margin:18px 0 0;font-size:14.5px;color:rgba(74,52,35,.72);max-width:62ch">Fica a saber o valor antecipadamente: escolha a frequência e nós tratamos do resto.</p>
+      <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(8px,2vw,14px);margin-top:26px;max-width:430px">
+        <div style="display:flex;flex-direction:column;gap:2px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:16px;padding:clamp(12px,2.5vw,16px) clamp(12px,3vw,22px);min-width:0">
+          <span data-i18n="preco_l1" style="font-size:clamp(10px,2.4vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Meio-dia</span>
+          <span style="font-family:'Playfair Display',serif;font-size:clamp(19px,4.5vw,26px);color:#4A3423;line-height:1.2">15€</span>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:2px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:16px;padding:clamp(12px,2.5vw,16px) clamp(12px,3vw,22px);min-width:0">
+          <span data-i18n="preco_l2" style="font-size:clamp(10px,2.4vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Dia avulso</span>
+          <span style="font-family:'Playfair Display',serif;font-size:clamp(19px,4.5vw,26px);color:#4A3423;line-height:1.2">25€</span>
+        </div>
+      </div>
+      <p data-i18n="preco_nota" style="margin:14px 0 0;font-size:13px;color:rgba(74,52,35,.6);max-width:62ch">Planos mensais de 1 a 5 dias por semana, quanto mais dias, menor o preço por dia. Sem taxas de inscrição e sem custos adicionais.</p>
+    </div>
+
+    <div data-reveal="" style="margin-top:48px;max-width:760px">
+      <h3 data-i18n="tab_h3" style="font-family:'Playfair Display',serif;font-weight:500;font-size:clamp(22px,2.6vw,26px);margin:0 0 6px">Planos mensais: preço normal e preço Founders</h3>
+      <p data-i18n="tab_p" style="margin:0 0 20px;font-size:14.5px;color:rgba(74,52,35,.72);max-width:60ch">O preço Founders mantém-se enquanto o plano estiver ativo, mesmo que a tabela geral suba.</p>
+      <div role="table" aria-label="Comparação de preços" style="background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:18px;overflow:hidden">
+        <div role="row" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;padding:14px clamp(14px,3vw,24px)">
+          <span role="columnheader" data-i18n="tab_c1" style="font-size:clamp(10px,2.3vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Plano</span>
+          <span role="columnheader" data-i18n="tab_c2" style="font-size:clamp(10px,2.3vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Normal</span>
+          <span role="columnheader" data-i18n="tab_c3" style="font-size:clamp(10px,2.3vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Founders</span>
+          <span role="columnheader" data-i18n="tab_c4" style="font-size:clamp(10px,2.3vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Poupança</span>
+        </div>
+        <div role="row" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;align-items:center;padding:14px clamp(14px,3vw,24px);border-top:1px solid rgba(74,52,35,.08);">
+          <span role="cell" data-i18n="tab_d1" style="font-size:clamp(13px,2.8vw,15px);font-weight:600;color:#4A3423">1 dia/semana</span>
+          <span role="cell" style="font-family:'Playfair Display',serif;font-size:clamp(16px,3.4vw,20px);color:#4A3423;">90€</span>
+          <span role="cell" style="display:flex;flex-direction:column;gap:1px"><span style="color:rgba(74,52,35,.35)">—</span></span>
+          <span role="cell" style="font-size:clamp(13px,2.8vw,15px);font-weight:700;color:rgba(74,52,35,.35)">—</span>
+        </div>
+        <div role="row" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;align-items:center;padding:14px clamp(14px,3vw,24px);border-top:1px solid rgba(74,52,35,.08);">
+          <span role="cell" data-i18n="tab_d2" style="font-size:clamp(13px,2.8vw,15px);font-weight:600;color:#4A3423">2 dias/semana</span>
+          <span role="cell" style="font-family:'Playfair Display',serif;font-size:clamp(16px,3.4vw,20px);color:#4A3423;">165€</span>
+          <span role="cell" style="display:flex;flex-direction:column;gap:1px"><span style="color:rgba(74,52,35,.35)">—</span></span>
+          <span role="cell" style="font-size:clamp(13px,2.8vw,15px);font-weight:700;color:rgba(74,52,35,.35)">—</span>
+        </div>
+        <div role="row" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;align-items:center;padding:14px clamp(14px,3vw,24px);border-top:1px solid rgba(74,52,35,.08);background:rgba(217,190,140,.22)">
+          <span role="cell" data-i18n="tab_d3" style="font-size:clamp(13px,2.8vw,15px);font-weight:600;color:#4A3423">3 dias/semana</span>
+          <span role="cell" style="font-family:'Playfair Display',serif;font-size:clamp(16px,3.4vw,20px);color:rgba(74,52,35,.6);text-decoration:line-through;text-decoration-thickness:1.5px">215€</span>
+          <span role="cell" style="display:flex;flex-direction:column;gap:1px"><span style="font-family:'Playfair Display',serif;font-size:clamp(17px,3.6vw,22px);color:#4A3423;font-weight:600">199€</span><span data-i18n="tab_d3_f" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#8A6A2F">Founder Flex</span></span>
+          <span role="cell" style="font-size:clamp(13px,2.8vw,15px);font-weight:700;color:#4A3423">16€/mês</span>
+        </div>
+        <div role="row" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;align-items:center;padding:14px clamp(14px,3vw,24px);border-top:1px solid rgba(74,52,35,.08);">
+          <span role="cell" data-i18n="tab_d4" style="font-size:clamp(13px,2.8vw,15px);font-weight:600;color:#4A3423">4 dias/semana</span>
+          <span role="cell" style="font-family:'Playfair Display',serif;font-size:clamp(16px,3.4vw,20px);color:#4A3423;">265€</span>
+          <span role="cell" style="display:flex;flex-direction:column;gap:1px"><span style="color:rgba(74,52,35,.35)">—</span></span>
+          <span role="cell" style="font-size:clamp(13px,2.8vw,15px);font-weight:700;color:rgba(74,52,35,.35)">—</span>
+        </div>
+        <div role="row" style="display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) minmax(0,1.1fr) minmax(0,1fr);gap:8px;align-items:center;padding:14px clamp(14px,3vw,24px);border-top:1px solid rgba(74,52,35,.08);background:rgba(217,190,140,.22)">
+          <span role="cell" data-i18n="tab_d5" style="font-size:clamp(13px,2.8vw,15px);font-weight:600;color:#4A3423">5 dias/semana</span>
+          <span role="cell" style="font-family:'Playfair Display',serif;font-size:clamp(16px,3.4vw,20px);color:rgba(74,52,35,.6);text-decoration:line-through;text-decoration-thickness:1.5px">300€</span>
+          <span role="cell" style="display:flex;flex-direction:column;gap:1px"><span style="font-family:'Playfair Display',serif;font-size:clamp(17px,3.6vw,22px);color:#4A3423;font-weight:600">279€</span><span data-i18n="tab_d5_f" style="font-size:11px;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:#8A6A2F">Founder 5 dias</span></span>
+          <span role="cell" style="font-size:clamp(13px,2.8vw,15px);font-weight:700;color:#4A3423">21€/mês</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVIÇOS ============ -->
 <section id="servicos" data-screen-label="Serviços" style="padding:clamp(64px,9vw,96px) 0">
   <div style="max-width:1120px;margin:0 auto;padding:0 24px">
     <div data-reveal="">
@@ -291,6 +361,29 @@ a{color:#4A3423}a:hover{color:#6B4A32}
 </section>
 
 <!-- ============ GALERIA ============ -->
+<section id="galeria" data-screen-label="Galeria" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px">
+    <div data-reveal="">
+      <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#C09A4F;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="gal_eyebrow">A vila em imagens</span><span style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span></span>
+      <h2 data-i18n="gal_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,3.6vw,44px);margin:18px 0 14px">Momentos do dia-a-dia.</h2>
+      <p data-i18n="gal_intro" style="max-width:58ch;color:rgba(74,52,35,.8);margin:0">O dia-a-dia na vila: os nossos <strong>patudos</strong> entre brincadeiras, descanso e mimos.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:24px;margin-top:52px">
+      <div data-reveal="" data-mq="gal-up" style="border-radius:200px 200px 18px 18px;overflow:hidden;height:320px;position:relative">
+        <img src="fotos/gal-1.jpg" alt="Cão branco de peitoral rosa no parque da Vila Canina" width="640" height="800" loading="lazy" decoding="async" style="display:block;width:100%;height:320px;object-fit:cover">
+      </div>
+      <div data-reveal="" data-mq="gal-rect" data-reveal-delay="100" style="border-radius:18px;overflow:hidden;height:320px;position:relative">
+        <img src="fotos/gal-2.jpg" alt="Cachorro pastor-alemão com bandana laranja na Vila Canina" width="640" height="800" loading="lazy" decoding="async" style="display:block;width:100%;height:320px;object-fit:cover">
+      </div>
+      <div data-reveal="" data-mq="gal-rect" data-reveal-delay="200" style="border-radius:18px;overflow:hidden;height:320px;position:relative">
+        <img src="fotos/gal-3.jpg" alt="Pastor-alemão com bandana amarela junto ao mural da Vila Canina" width="640" height="800" loading="lazy" decoding="async" style="display:block;width:100%;height:320px;object-fit:cover">
+      </div>
+      <div data-reveal="" data-mq="gal-down" data-reveal-delay="300" style="border-radius:200px 200px 18px 18px;overflow:hidden;height:320px;position:relative">
+        <img src="fotos/gal-4.jpg" alt="Boieiro de Berna a interagir com a equipa da Vila Canina" width="640" height="800" loading="lazy" decoding="async" style="display:block;width:100%;height:320px;object-fit:cover">
+      </div>
+    </div>
+  </div>
+</section>
 <!-- ============ INSCRIÇÕES / COMO FUNCIONA ============ -->
 <section id="inscricoes" data-screen-label="Inscrições" style="padding:clamp(64px,9vw,96px) 0">
   <div style="max-width:1120px;margin:0 auto;padding:0 24px">
@@ -376,7 +469,7 @@ a{color:#4A3423}a:hover{color:#6B4A32}
         <p data-i18n="groom_combo_p" style="font-size:15px;color:rgba(246,241,231,.78);margin:0;max-width:52ch">Com plano mensal de creche ativo, tem desconto de 5% no serviço de grooming.</p>
       </div>
       <div style="justify-self:start">
-        <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Queria%20um%20or%C3%A7amento%20de%20banho%20e%20tosquia%20para%20o%20meu%20c%C3%A3o%20%E2%9C%82%EF%B8%8F" target="_blank" rel="noopener" data-i18n="groom_cta" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;background:#C09A4F;color:#4A3423;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .55s var(--spring),box-shadow .3s ease;text-align:center" class="vh9">Pedir orçamento de grooming<br>(BREVEMENTE)</a>
+        <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Queria%20um%20or%C3%A7amento%20de%20banho%20e%20tosquia%20para%20o%20meu%20c%C3%A3o%20%E2%9C%82%EF%B8%8F" target="_blank" rel="noopener" data-i18n="groom_cta" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;background:#C09A4F;color:#4A3423;box-shadow:0 8px 24px rgba(0,0,0,.25);transition:transform .55s var(--spring),box-shadow .3s ease;text-align:center" class="vh9">Pedir orçamento de grooming</a>
         <p data-i18n="groom_nota" style="margin:14px 0 0;font-size:13px;color:rgba(246,241,231,.55);max-width:36ch">O preço depende do peso, do tamanho e do estado do pelo, informamos o valor exato antes da marcação.</p>
       </div>
     </div>
@@ -384,229 +477,33 @@ a{color:#4A3423}a:hover{color:#6B4A32}
 </section>
 
 <!-- ============ PET SITTING ============ -->
-<section id="petsitting" data-screen-label="Pet Sitting" style="padding:clamp(64px,9vw,96px) 0;background:#4A3423;color:#F6F1E7">
+<section id="petsitting" data-screen-label="Pet Sitting" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8;color:#4A3423">
   <div style="max-width:1120px;margin:0 auto;padding:0 24px">
     <div data-reveal="">
-      <h2 data-i18n="ps_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,3.6vw,44px);margin:0;color:#F6F1E7">Pet Sitting</h2>
-      <p data-i18n="ps_eyebrow" style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#D9BE8C;font-weight:700;margin:12px 0 22px">Em sua casa, na rotina do seu animal</p>
-      <p data-i18n="ps_intro" style="max-width:60ch;color:rgba(246,241,231,.82);margin:0">Há animais que não lidam bem com mudanças. Por isso, o nosso serviço de petsitting permite que o seu animal permaneça no conforto da sua casa, mantendo a sua rotina, os seus hábitos e o ambiente onde se sente seguro.</p>
+      <h2 data-i18n="ps_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,3.6vw,44px);margin:0;color:#4A3423">Pet Sitting</h2>
+      <p data-i18n="ps_eyebrow" style="font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#C09A4F;font-weight:700;margin:12px 0 22px">Em sua casa, na rotina do seu animal</p>
+      <p data-i18n="ps_intro" style="max-width:60ch;color:rgba(74,52,35,.8);margin:0">Há animais que não lidam bem com mudanças. Por isso, o nosso serviço de petsitting permite que o seu animal permaneça no conforto da sua casa, mantendo a sua rotina, os seus hábitos e o ambiente onde se sente seguro.</p>
     </div>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:40px">
-      <div data-reveal="" data-reveal-delay="0" style="border:1px solid rgba(217,190,140,.25);border-radius:20px;padding:clamp(24px,3.5vw,34px)">
-        <h3 data-i18n="ps1_h3" style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;color:#D9BE8C;margin:0">Visitas</h3>
-        <p data-i18n="ps1_sub" style="font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#C09A4F;margin:8px 0 22px">45 minutos cada</p>
-        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:14px"><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li1">Comida, água fresca e necessidades</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li2">Companhia, brincadeira e carinho</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li3">Medicação, se for preciso</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li4">Fotografias e mensagem em cada visita</span></li></ul>
-        <p data-i18n="ps1_nota" style="font-size:14px;color:rgba(246,241,231,.72);margin:22px 0 0">Também temos a opção de passeios individuais.</p>
+      <div data-reveal="" data-reveal-delay="0" style="border:1px solid rgba(192,154,79,.4);border-radius:20px;background:#FDFBF7;padding:clamp(24px,3.5vw,34px)">
+        <h3 data-i18n="ps1_h3" style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;color:#4A3423;margin:0">Visitas</h3>
+        <p data-i18n="ps1_sub" style="font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#8A6A2F;margin:8px 0 22px">45 minutos cada</p>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:14px"><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li1">Comida, água fresca e necessidades</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li2">Companhia, brincadeira e carinho</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li3">Medicação, se for preciso</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps1_li4">Fotografias e mensagem em cada visita</span></li></ul>
+        <p data-i18n="ps1_nota" style="font-size:14px;color:rgba(74,52,35,.7);margin:22px 0 0">Também temos a opção de passeios individuais.</p>
       </div>
-      <div data-reveal="" data-reveal-delay="110" style="border:1px solid rgba(217,190,140,.25);border-radius:20px;padding:clamp(24px,3.5vw,34px)">
-        <h3 data-i18n="ps2_h3" style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;color:#D9BE8C;margin:0">Pacotes de férias</h3>
-        <p data-i18n="ps2_sub" style="font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#C09A4F;margin:8px 0 22px">Quando viajar</p>
-        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:14px"><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li1">Dia completo: duas visitas por dia</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li2">Pacotes de vários dias, com valor mais favorável</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li3">Fotografias e mensagem em cada visita</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#F6F1E7"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li4">Fins de semana conforme disponibilidade</span></li></ul>
-        <p data-i18n="ps2_nota" style="font-size:14px;color:rgba(246,241,231,.72);margin:22px 0 0">A primeira reunião em sua casa, para conhecer o seu animal e a respetiva rotina, é gratuita.</p>
+      <div data-reveal="" data-reveal-delay="110" style="border:1px solid rgba(192,154,79,.4);border-radius:20px;background:#FDFBF7;padding:clamp(24px,3.5vw,34px)">
+        <h3 data-i18n="ps2_h3" style="font-family:'Playfair Display',serif;font-weight:600;font-size:24px;color:#4A3423;margin:0">Pacotes de férias</h3>
+        <p data-i18n="ps2_sub" style="font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:700;color:#8A6A2F;margin:8px 0 22px">Quando viajar</p>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:14px"><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li1">Dia completo: duas visitas por dia</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li2">Pacotes de vários dias, com valor mais favorável</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li3">Fotografias e mensagem em cada visita</span></li><li style="display:flex;gap:12px;align-items:baseline;font-size:15px;color:#4A3423"><span aria-hidden="true" style="flex:none;width:12px;height:1.5px;background:#C09A4F;transform:translateY(-4px)"></span><span data-i18n="ps2_li4">Fins de semana conforme disponibilidade</span></li></ul>
+        <p data-i18n="ps2_nota" style="font-size:14px;color:rgba(74,52,35,.7);margin:22px 0 0">A primeira reunião em sua casa, para conhecer o seu animal e a respetiva rotina, é gratuita.</p>
       </div>
     </div>
-    <div data-reveal="" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border:1px solid rgba(217,190,140,.25);border-radius:20px;padding:clamp(20px,3vw,28px) clamp(22px,3vw,30px);margin-top:24px">
-      <p style="margin:0;max-width:62ch;font-size:15px;color:rgba(246,241,231,.82)"><strong data-i18n="ps_cta_b" style="color:#FDFBF7">Cada casa é um caso.</strong> <span data-i18n="ps_cta_p">Indique-nos as datas, quantas visitas por dia e se há mais de um animal, apresentamos uma proposta à medida.</span></p>
-      <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Gostava%20de%20pedir%20uma%20proposta%20de%20pet%20sitting." target="_blank" rel="noopener" data-i18n="ps_cta_btn" style="display:inline-flex;align-items:center;padding:15px 34px;border-radius:999px;background:#C9A35E;color:#4A3423;font-weight:700;font-size:15px;text-decoration:none;flex:none;text-align:center">Pedir proposta<br>(BREVEMENTE)</a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ HORÁRIOS & PREÇOS ============ -->
-<section id="precos" data-screen-label="Horários e preços" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8">
-  <div style="max-width:1120px;margin:0 auto;padding:0 24px">
-    <div data-reveal="">
-      <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#C09A4F;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="precos_eyebrow">Horários &amp; preços creche</span><span style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span></span>
-      <h2 data-i18n="precos_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,3.6vw,44px);margin:18px 0 20px">Preço simples, sem surpresas.</h2>
-      <span style="display:inline-flex;align-items:center;gap:10px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:999px;padding:10px 22px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#6B4A32"><svg width="15" height="15" viewBox="0 0 40 40" fill="#C09A4F" aria-hidden="true" style="flex:none"><g><ellipse cx="12" cy="11" rx="4" ry="5"></ellipse><ellipse cx="28" cy="11" rx="4" ry="5"></ellipse><ellipse cx="5" cy="21" rx="3.5" ry="4.5"></ellipse><ellipse cx="35" cy="21" rx="3.5" ry="4.5"></ellipse><path d="M20 18c6 0 11 5 11 10 0 4-3 7-7 7-1.5 0-2.8-.5-4-.5s-2.5.5-4 .5c-4 0-7-3-7-7 0-5 5-10 11-10z"></path></g></svg><span data-i18n="precos_horario">Dias úteis · 7h30–19h · Sem pernoita</span></span>
-      <p data-i18n="precos_incluido" style="margin:18px 0 0;font-size:14.5px;color:rgba(74,52,35,.72);max-width:62ch">Fica a saber o valor antecipadamente: escolha a frequência e nós tratamos do resto.</p>
-      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,2vw,14px);margin-top:26px;max-width:640px">
-        <div style="display:flex;flex-direction:column;gap:2px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:16px;padding:clamp(12px,2.5vw,16px) clamp(12px,3vw,22px);min-width:0">
-          <span data-i18n="preco_l1" style="font-size:clamp(10px,2.4vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Meio-dia</span>
-          <span style="font-family:'Playfair Display',serif;font-size:clamp(19px,4.5vw,26px);color:#4A3423;line-height:1.2">15€</span>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:2px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:16px;padding:clamp(12px,2.5vw,16px) clamp(12px,3vw,22px);min-width:0">
-          <span data-i18n="preco_l2" style="font-size:clamp(10px,2.4vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Dia avulso</span>
-          <span style="font-family:'Playfair Display',serif;font-size:clamp(19px,4.5vw,26px);color:#4A3423;line-height:1.2">25€</span>
-        </div>
-        <div style="display:flex;flex-direction:column;gap:2px;background:#FDFBF7;border:1px solid rgba(192,154,79,.4);border-radius:16px;padding:clamp(12px,2.5vw,16px) clamp(12px,3vw,22px);min-width:0">
-          <span data-i18n="preco_l3" style="font-size:clamp(10px,2.4vw,11.5px);letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#6B4A32">Planos mensais</span>
-          <span style="font-family:'Playfair Display',serif;font-size:clamp(19px,4.5vw,26px);color:#4A3423;line-height:1.2"><span data-i18n="preco_desde3" style="font-size:13px;font-family:'Karla',sans-serif;font-weight:600;color:rgba(74,52,35,.6)">desde </span>90<span data-i18n="preco_suf3" style="font-size:15px">€/mês</span></span>
-        </div>
-      </div>
-      <p data-i18n="preco_nota" style="margin:14px 0 0;font-size:13px;color:rgba(74,52,35,.6);max-width:62ch">Planos mensais de 1 a 5 dias por semana, quanto mais dias, menor o preço por dia. Sem taxas de inscrição e sem custos adicionais.</p>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(32px,5vw,56px);align-items:start;margin-top:48px">
-      <div data-reveal="">
-        <h3 data-i18n="form_side_h3" style="font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 0 18px">O que incluir na mensagem</h3>
-        <ul style="list-style:none;display:grid;gap:14px;margin:0 0 28px;padding:0">
-          <li data-i18n="form_li1" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:9px;width:14px;height:2px;background:#C09A4F"></span>Nome, raça e idade do seu cão</li>
-          <li data-i18n="form_li2" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position: absolute; left: 0px; top: 9px; width: 14px; height: 2px; background: rgb(192, 154, 79);"></span>Os dias que procuras (avulso ou plano mensal)</li>
-          <li data-i18n="form_li3" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:9px;width:14px;height:2px;background:#C09A4F"></span>Se pretende também banho &amp; tosquia</li>
-          <li data-i18n="form_li4" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:9px;width:14px;height:2px;background:#C09A4F"></span>Qualquer dúvida que tenha</li>
-        </ul>
-        <p data-i18n="form_side_note" style="font-size:14.5px;color:rgba(74,52,35,.7);margin:0 0 24px;max-width:42ch">Respondemos o mais rápido possível com tudo o que precisa de saber para marcar a avaliação.</p>
-        <div style="margin-top:6px;padding-top:28px;border-top:1px solid rgba(74,52,35,.14);display:grid;gap:20px">
-          <div style="display:flex;gap:14px;align-items:flex-start">
-            <span style="width:40px;height:40px;flex:none;display:grid;place-items:center;border:1.5px solid rgba(192,154,79,.5);border-radius:50%;color:#6B4A32"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4.5"></path></svg></span>
-            <div><strong data-i18n="info1_t" style="display:block;font-weight:700;font-size:15px;color:#4A3423;margin-bottom:2px">Avaliação comportamental gratuita</strong><span data-i18n="info1_s" style="display:block;font-size:13.5px;color:rgba(74,52,35,.7);line-height:1.45">Conhecemos o seu cão antes de começar, sem custo.</span></div>
-          </div>
-          <div style="display:flex;gap:14px;align-items:flex-start">
-            <span style="width:40px;height:40px;flex:none;display:grid;place-items:center;border:1.5px solid rgba(192,154,79,.5);border-radius:50%;color:#6B4A32"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg></span>
-            <div><strong data-i18n="info2_t" style="display:block;font-weight:700;font-size:15px;color:#4A3423;margin-bottom:2px">Planos com fidelização de 3 meses</strong><span data-i18n="info2_s" style="display:block;font-size:13.5px;color:rgba(74,52,35,.7);line-height:1.45">Cancelamentos com aviso prévio de 1 mês.</span></div>
-          </div>
-          <div style="display:flex;gap:14px;align-items:flex-start">
-            <span style="width:40px;height:40px;flex:none;display:grid;place-items:center;border:1.5px solid rgba(192,154,79,.5);border-radius:50%;color:#6B4A32"><svg width="20" height="20" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><g><ellipse cx="12" cy="11" rx="4" ry="5"></ellipse><ellipse cx="28" cy="11" rx="4" ry="5"></ellipse><ellipse cx="5" cy="21" rx="3.5" ry="4.5"></ellipse><ellipse cx="35" cy="21" rx="3.5" ry="4.5"></ellipse><path d="M20 18c6 0 11 5 11 10 0 4-3 7-7 7-1.5 0-2.8-.5-4-.5s-2.5.5-4 .5c-4 0-7-3-7-7 0-5 5-10 11-10z"></path></g></svg></span>
-            <div><strong data-i18n="info3_t" style="display:block;font-weight:700;font-size:15px;color:#4A3423;margin-bottom:2px">Socialização segura e acompanhada</strong><span data-i18n="info3_s" style="display:block;font-size:13.5px;color:rgba(74,52,35,.7);line-height:1.45">Separados por energia e temperamento.</span></div>
-          </div>
-        </div>
-      </div>
-      <div data-reveal="" data-reveal-delay="140" style="background:#FDFBF7;border:1px solid rgba(74,52,35,.09);border-radius:18px;padding:clamp(22px,3vw,30px);box-shadow:0 24px 48px rgba(74,52,35,.08);max-width:460px;width:100%;justify-self:end">
-        <div id="form-ok" style="display:none">
-          <div style="text-align:center;padding:26px 0">
-            <div style="width:60px;height:60px;margin:0 auto 18px;display:grid;place-items:center;border-radius:50%;background:rgba(192,154,79,.2);color:#6B4A32"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></div>
-            <h3 data-i18n="form_thanks_h" style="font-family:'Playfair Display',serif;font-weight:500;font-size:23px;margin:0 0 8px">A sua mensagem está a caminho!</h3>
-            <p data-i18n="form_thanks_p" style="font-size:15px;color:rgba(74,52,35,.75);margin:0 auto;max-width:34ch">Confirme o envio na aplicação que se abriu. Respondemos depressa — normalmente no próprio dia.</p>
-          </div>
-        </div>
-        
-          <form id="form-main">
-            <h3 data-i18n="form_h3" style="font-family:'Playfair Display',serif;font-weight:500;font-size:22px;margin:0 0 16px">Mande-nos uma mensagem.</h3>
-            <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
-              <label style="display:block;margin-bottom:14px"><span data-i18n="form_nome" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Primeiro nome *</span><input name="nome" required="" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
-              <label style="display:block;margin-bottom:14px"><span data-i18n="form_apelido" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Apelido</span><input name="apelido" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
-            </div>
-            <label style="display:block;margin-bottom:14px"><span data-i18n="form_email" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Email *</span><input type="email" name="email" required="" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
-            <label style="display:block;margin-bottom:14px"><span data-i18n="form_tel" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Telemóvel</span><input name="telefone" inputmode="tel" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
-            <label style="display:block;margin-bottom:14px"><span data-i18n="form_cao" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">O seu cão (nome e raça)</span><input name="cao" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
-            <div style="margin-bottom:18px;position:relative"><span data-i18n="form_freq" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:8px">O que procuras</span>
-              <input type="hidden" name="frequencia" id="freq-input" value="">
-              <button type="button" aria-haspopup="listbox" aria-expanded="false" data-act="freq" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:12px 15px;border-radius:12px;border:1.5px solid rgba(74,52,35,.22);background:#FFFFFF;font-family:'Karla',sans-serif;font-size:14.5px;font-weight:500;color:rgba(74,52,35,.55);cursor:pointer;transition:border-color .2s ease">
-                <span id="freq-label">Escolha uma opção</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B4A32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;transition:transform .35s var(--spring);transform:rotate(0deg)"><path d="M6 9l6 6 6-6"></path></svg>
-              </button>
-              <div id="freq-list" style="display:none">
-                <ul role="listbox" style="list-style:none;margin:6px 0 0;padding:6px;position:absolute;left:0;right:0;top:100%;z-index:20;background:#FFFFFF;border:1px solid rgba(74,52,35,.14);border-radius:14px;box-shadow:0 20px 44px rgba(74,52,35,.18);display:grid;gap:2px">
-                  
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Meio-dia" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>Meio-dia</span>
-                    </li>
-                  
-
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Avaliação comportamental" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>Avaliação comportamental</span>
-                    </li>
-                  
-
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="1–2 dias por semana" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>1–2 dias por semana</span>
-                    </li>
-                  
-
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Founder Flex — 3 dias — 8 vagas" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>Founder Flex — 3 dias — 8 vagas</span>
-                    </li>
-                  
-
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Founder 5 dias — 8 vagas" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>Founder 5 dias — 8 vagas</span>
-                    </li>
-                  
-
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Banho & tosquia" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>Banho &amp; tosquia</span>
-                    </li>
-                  
-
-                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Ajudem-me a escolher" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
-                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
-                      <span>Ajudem-me a escolher</span>
-                    </li>
-                  
-                </ul>
-              </div>
-            </div>
-            <label style="display:block;margin-bottom:18px"><span data-i18n="form_msg" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Mensagem</span><textarea name="mensagem" rows="2" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;resize:vertical;transition:border-color .2s" class="vf10"></textarea></label>
-            <label style="display:flex;gap:10px;align-items:flex-start;margin:0 0 18px;font-size:13px;color:rgba(74,52,35,.72);line-height:1.45;cursor:pointer">
-              <input type="checkbox" name="consent" required="" style="flex:none;width:17px;height:17px;margin-top:2px;accent-color:#C09A4F">
-              <span data-i18n="form_consent">Autorizo o tratamento dos meus dados para responder a este pedido, nos termos da <a href="privacidade.html" style="color:#6B4A32;font-weight:600">política de privacidade</a>.</span>
-            </label>
-            <div style="display:flex;gap:12px;flex-wrap:wrap">
-              <button type="submit" name="via" value="wa" style="flex:1;min-width:170px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border:none;border-radius:999px;font-family:'Karla',sans-serif;font-weight:700;font-size:14.5px;background:#4A3423;color:#FDFBF7;cursor:pointer;box-shadow:0 8px 24px rgba(74,52,35,.25);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh5">
-                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7-3.9-3.4-4-3.6-.8-1.1-.8-2.1.5-1.5.7-1.7.4-.3.6-.3h.4c.2 0 .4 0 .5.4l.8 1.9c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6a7.4 7.4 0 0 0 1.4 1.7 6.7 6.7 0 0 0 2 1.2c.2.1.4.1.6-.1l.6-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3a2 2 0 0 1 0 1Z"></path></svg>
-                <span data-i18n="form_send_wa">Enviar por WhatsApp</span>
-              </button>
-            </div>
-          </form>
-        
-      </div>
+    <div data-reveal="" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;border:1px solid rgba(192,154,79,.4);border-radius:20px;background:#FDFBF7;padding:clamp(20px,3vw,28px) clamp(22px,3vw,30px);margin-top:24px">
+      <p style="margin:0;max-width:62ch;font-size:15px;color:rgba(74,52,35,.8)"><strong data-i18n="ps_cta_b" style="color:#4A3423">Cada casa é um caso.</strong> <span data-i18n="ps_cta_p">Indique-nos as datas, quantas visitas por dia e se há mais de um animal, apresentamos uma proposta à medida.</span></p>
+      <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Gostava%20de%20pedir%20uma%20proposta%20de%20pet%20sitting." target="_blank" rel="noopener" data-i18n="ps_cta_btn" style="display:inline-flex;align-items:center;padding:15px 34px;border-radius:999px;background:#4A3423;color:#FDFBF7;font-weight:700;font-size:15px;text-decoration:none;flex:none;text-align:center">Pedir proposta</a>
     </div>
   </div>
 </section>
-
-<!-- ============ FOUNDERS ============ -->
-
-<section id="founders" data-screen-label="Founders Club" style="padding:clamp(64px,9vw,96px) 0;background:#4A3423;color:#F6F1E7">
-  <div style="max-width:1120px;margin:0 auto;padding:0 24px">
-    <div data-reveal="">
-      <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#D9BE8C;font-weight:700;display:flex;align-items:center;gap:14px"><span data-i18n="found_eyebrow">Antes da abertura</span><span style="height:1px;width:48px;background:rgba(217,190,140,.5);display:inline-block;flex:none"></span></span>
-      <h2 data-i18n="found_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;color:#F6F1E7;font-size:clamp(30px,3.6vw,44px);margin:18px 0 14px;max-width:22ch">Founders Club — os primeiros 16 cães da vila.</h2>
-      <p data-i18n="found_intro" style="color:rgba(246,241,231,.8);max-width:58ch;margin:0">Para os tutores que confiam em nós desde o primeiro dia: condições que nunca mais vão voltar.</p>
-    </div>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px;margin-top:52px">
-      <div data-reveal="" data-reveal-delay="140" style="border:1px solid rgba(217,190,140,.4);border-radius:18px;padding:36px 32px;background:rgba(253,251,247,.04);transition:transform .7s var(--spring),border-color .35s ease" class="vh12">
-        <span data-i18n="found_tag2" style="display:inline-block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#4A3423;background:#D9BE8C;border-radius:999px;padding:6px 14px;margin-bottom:18px">8 vagas</span>
-        <h3 data-i18n="found2_h3" style="font-family:'Playfair Display',serif;font-weight:500;color:#F6F1E7;font-size:26px;margin:0 0 6px">Founder Flex — 3 dias</h3>
-        <p data-i18n="found2_sub" style="font-size:14px;color:#D9BE8C;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px">Três dias fixos por semana</p>
-        <div style="display:flex;align-items:baseline;gap:8px;margin:0 0 18px"><span style="font-family:'Playfair Display',serif;font-size:38px;line-height:1;color:#F6F1E7">199€</span><span data-i18n="found_permes2" style="font-size:14px;color:rgba(246,241,231,.65);font-weight:600">/mês</span></div>
-        <ul style="list-style:none;display:grid;gap:10px;margin:0;padding:0">
-          <li data-i18n="found2_li1" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Preço permanente*</li>
-          <li data-i18n="found2_li2" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position: absolute; left: 0px; top: 8px; width: 14px; height: 2px; background: rgb(192, 154, 79);"></span>10% nos serviços de Grooming*</li>
-          <li data-i18n="found2_li4" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Kit Founders de boas-vindas</li>
-        </ul>
-      </div>
-      <div data-reveal="" style="border:1px solid rgba(217,190,140,.4);border-radius:18px;padding:36px 32px;background:rgba(253,251,247,.04);transition:transform .7s var(--spring),border-color .35s ease" class="vh12">
-        <span data-i18n="found_tag1" style="display:inline-block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:#4A3423;background:#D9BE8C;border-radius:999px;padding:6px 14px;margin-bottom:18px">8 vagas</span>
-        <h3 data-i18n="found1_h3" style="font-family:'Playfair Display',serif;font-weight:500;color:#F6F1E7;font-size:26px;margin:0 0 6px">Founder - 5 dias</h3>
-        <p data-i18n="found1_sub" style="font-size:14px;color:#D9BE8C;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px">Para o cão que vem todos os dias</p>
-        <div style="display:flex;align-items:baseline;gap:8px;margin:0 0 18px"><span style="font-family:'Playfair Display',serif;font-size:38px;line-height:1;color:#F6F1E7">279€</span><span data-i18n="found_permes" style="font-size:14px;color:rgba(246,241,231,.65);font-weight:600">/mês</span></div>
-        <ul style="list-style:none;display:grid;gap:10px;margin:0;padding:0">
-          <li data-i18n="found1_li1" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Preço permanente*</li>
-          <li data-i18n="found1_li2" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position: absolute; left: 0px; top: 8px; width: 14px; height: 2px; background: rgb(192, 154, 79);"></span>20% nos serviços de Grooming*</li>
-          <li data-i18n="found1_li4" style="font-size:15px;color:rgba(246,241,231,.85);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Kit Founders de boas-vindas</li>
-        </ul>
-      </div>
-    </div>
-    <div data-reveal="" style="margin-top:48px;text-align:center">
-      <a href="founders.html" data-i18n="found_cta" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;background:#C09A4F;color:#4A3423;box-shadow:0 8px 24px rgba(0,0,0,.3);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh13">Quero garantir a minha vaga</a>
-      <p data-i18n="found_disc" style="margin:16px 0 0;font-size:13px;color:rgba(246,241,231,.55)">As vagas são atribuídas por ordem de inscrição e confirmadas após avaliação comportamental aprovada. Não acumulável com outras campanhas.<br>*Condições aplicáveis enquanto o plano estiver ativo.</p>
-    </div>
-    <div data-reveal="" style="margin:48px auto 0;max-width:600px;background:rgba(253,251,247,.06);border:1px solid rgba(217,190,140,.35);border-radius:18px;padding:30px 32px;text-align:center">
-      <div id="wait-ok" style="display:none">
-        <div style="padding:8px 0">
-          <div style="width:52px;height:52px;margin:0 auto 14px;display:grid;place-items:center;border-radius:50%;background:rgba(217,190,140,.2);color:#D9BE8C"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></div>
-          <h3 data-i18n="wait_ok_h" style="font-family:'Playfair Display',serif;font-weight:500;font-size:22px;margin:0 0 6px;color:#F6F1E7">Está na lista!</h3>
-          <p data-i18n="wait_ok_p" style="font-size:14.5px;color:rgba(246,241,231,.75);margin:0 auto;max-width:40ch">Confirme o envio no WhatsApp que se abriu — receberá o aviso antes de toda a gente.</p>
-        </div>
-      </div>
-      
-        <h3 data-i18n="wait_t" style="font-family:'Playfair Display',serif;font-weight:500;font-size:23px;margin:0 0 8px;color:#F6F1E7">Ainda é cedo para decidir? Inscreva-se na lista de espera.</h3>
-        <p data-i18n="wait_p" style="font-size:14.5px;color:rgba(246,241,231,.75);margin:0 0 20px;max-width:48ch;margin-left:auto;margin-right:auto">Deixe o seu email e enviamos um aviso antes da abertura, quem está na lista tem prioridade.</p>
-        <form id="form-wait" style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center">
-          <input type="email" name="waitemail" required="" placeholder="nome@email.pt" style="flex:1;min-width:220px;padding:13px 18px;border-radius:999px;border:1.5px solid rgba(217,190,140,.4);background:rgba(253,251,247,.08);font-family:'Karla',sans-serif;font-size:14.5px;color:#F6F1E7;outline:none;transition:border-color .2s" class="vf14">
-          <button type="submit" data-i18n="wait_btn" style="flex:none;padding:13px 26px;border:none;border-radius:999px;font-family:'Karla',sans-serif;font-weight:700;font-size:14.5px;background:#C09A4F;color:#4A3423;cursor:pointer;transition:transform .55s var(--spring),box-shadow .3s ease" class="vh15">Avisem-me primeiro</button>
-        </form>
-      
-    </div>
-  </div>
-</section>
-
 
 <!-- ============ SOBRE ============ -->
 <section id="sobre" data-screen-label="Sobre nós" style="padding:clamp(64px,9vw,96px) 0">
@@ -733,6 +630,123 @@ a{color:#4A3423}a:hover{color:#6B4A32}
   </div>
 </section>
 
+<!-- ============ MENSAGEM ============ -->
+<section id="mensagem" data-screen-label="Mensagem" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8">
+  <div style="max-width:1120px;margin:0 auto;padding:0 24px">
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(32px,5vw,56px);align-items:start;">
+      <div data-reveal="">
+        <h3 data-i18n="form_side_h3" style="font-family:'Playfair Display',serif;font-weight:500;font-size:24px;margin:0 0 18px">O que incluir na mensagem</h3>
+        <ul style="list-style:none;display:grid;gap:14px;margin:0 0 28px;padding:0">
+          <li data-i18n="form_li1" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:9px;width:14px;height:2px;background:#C09A4F"></span>Nome, raça e idade do seu cão</li>
+          <li data-i18n="form_li2" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position: absolute; left: 0px; top: 9px; width: 14px; height: 2px; background: rgb(192, 154, 79);"></span>Os dias que procuras (avulso ou plano mensal)</li>
+          <li data-i18n="form_li3" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:9px;width:14px;height:2px;background:#C09A4F"></span>Se pretende também banho &amp; tosquia</li>
+          <li data-i18n="form_li4" style="font-size:15.5px;color:rgba(74,52,35,.82);padding-left:26px;position:relative"><span style="position:absolute;left:0;top:9px;width:14px;height:2px;background:#C09A4F"></span>Qualquer dúvida que tenha</li>
+        </ul>
+        <p data-i18n="form_side_note" style="font-size:14.5px;color:rgba(74,52,35,.7);margin:0 0 24px;max-width:42ch">Respondemos o mais rápido possível com tudo o que precisa de saber para marcar a avaliação.</p>
+        <div style="margin-top:6px;padding-top:28px;border-top:1px solid rgba(74,52,35,.14);display:grid;gap:20px">
+          <div style="display:flex;gap:14px;align-items:flex-start">
+            <span style="width:40px;height:40px;flex:none;display:grid;place-items:center;border:1.5px solid rgba(192,154,79,.5);border-radius:50%;color:#6B4A32"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6z"></path><path d="M9 12l2 2 4-4.5"></path></svg></span>
+            <div><strong data-i18n="info1_t" style="display:block;font-weight:700;font-size:15px;color:#4A3423;margin-bottom:2px">Avaliação comportamental gratuita</strong><span data-i18n="info1_s" style="display:block;font-size:13.5px;color:rgba(74,52,35,.7);line-height:1.45">Conhecemos o seu cão antes de começar, sem custo.</span></div>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start">
+            <span style="width:40px;height:40px;flex:none;display:grid;place-items:center;border:1.5px solid rgba(192,154,79,.5);border-radius:50%;color:#6B4A32"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"></rect><path d="M8 3v4M16 3v4M4 10h16"></path></svg></span>
+            <div><strong data-i18n="info2_t" style="display:block;font-weight:700;font-size:15px;color:#4A3423;margin-bottom:2px">Planos com fidelização de 3 meses</strong><span data-i18n="info2_s" style="display:block;font-size:13.5px;color:rgba(74,52,35,.7);line-height:1.45">Cancelamentos com aviso prévio de 1 mês.</span></div>
+          </div>
+          <div style="display:flex;gap:14px;align-items:flex-start">
+            <span style="width:40px;height:40px;flex:none;display:grid;place-items:center;border:1.5px solid rgba(192,154,79,.5);border-radius:50%;color:#6B4A32"><svg width="20" height="20" viewBox="0 0 40 40" fill="currentColor" aria-hidden="true"><g><ellipse cx="12" cy="11" rx="4" ry="5"></ellipse><ellipse cx="28" cy="11" rx="4" ry="5"></ellipse><ellipse cx="5" cy="21" rx="3.5" ry="4.5"></ellipse><ellipse cx="35" cy="21" rx="3.5" ry="4.5"></ellipse><path d="M20 18c6 0 11 5 11 10 0 4-3 7-7 7-1.5 0-2.8-.5-4-.5s-2.5.5-4 .5c-4 0-7-3-7-7 0-5 5-10 11-10z"></path></g></svg></span>
+            <div><strong data-i18n="info3_t" style="display:block;font-weight:700;font-size:15px;color:#4A3423;margin-bottom:2px">Socialização segura e acompanhada</strong><span data-i18n="info3_s" style="display:block;font-size:13.5px;color:rgba(74,52,35,.7);line-height:1.45">Separados por energia e temperamento.</span></div>
+          </div>
+        </div>
+      </div>
+      <div data-reveal="" data-reveal-delay="140" style="background:#FDFBF7;border:1px solid rgba(74,52,35,.09);border-radius:18px;padding:clamp(22px,3vw,30px);box-shadow:0 24px 48px rgba(74,52,35,.08);max-width:460px;width:100%;justify-self:end">
+        <div id="form-ok" style="display:none">
+          <div style="text-align:center;padding:26px 0">
+            <div style="width:60px;height:60px;margin:0 auto 18px;display:grid;place-items:center;border-radius:50%;background:rgba(192,154,79,.2);color:#6B4A32"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg></div>
+            <h3 data-i18n="form_thanks_h" style="font-family:'Playfair Display',serif;font-weight:500;font-size:23px;margin:0 0 8px">A sua mensagem está a caminho!</h3>
+            <p data-i18n="form_thanks_p" style="font-size:15px;color:rgba(74,52,35,.75);margin:0 auto;max-width:34ch">Confirme o envio na aplicação que se abriu. Respondemos depressa — normalmente no próprio dia.</p>
+          </div>
+        </div>
+        
+          <form id="form-main">
+            <h3 data-i18n="form_h3" style="font-family:'Playfair Display',serif;font-weight:500;font-size:22px;margin:0 0 16px">Mande-nos uma mensagem.</h3>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+              <label style="display:block;margin-bottom:14px"><span data-i18n="form_nome" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Primeiro nome *</span><input name="nome" required="" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
+              <label style="display:block;margin-bottom:14px"><span data-i18n="form_apelido" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Apelido</span><input name="apelido" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
+            </div>
+            <label style="display:block;margin-bottom:14px"><span data-i18n="form_email" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Email *</span><input type="email" name="email" required="" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
+            <label style="display:block;margin-bottom:14px"><span data-i18n="form_tel" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Telemóvel</span><input name="telefone" inputmode="tel" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
+            <label style="display:block;margin-bottom:14px"><span data-i18n="form_cao" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">O seu cão (nome e raça)</span><input name="cao" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;transition:border-color .2s" class="vf10"></label>
+            <div style="margin-bottom:18px;position:relative"><span data-i18n="form_freq" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:8px">O que procuras</span>
+              <input type="hidden" name="frequencia" id="freq-input" value="">
+              <button type="button" aria-haspopup="listbox" aria-expanded="false" data-act="freq" style="display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;text-align:left;padding:12px 15px;border-radius:12px;border:1.5px solid rgba(74,52,35,.22);background:#FFFFFF;font-family:'Karla',sans-serif;font-size:14.5px;font-weight:500;color:rgba(74,52,35,.55);cursor:pointer;transition:border-color .2s ease">
+                <span id="freq-label">Escolha uma opção</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#6B4A32" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex:none;transition:transform .35s var(--spring);transform:rotate(0deg)"><path d="M6 9l6 6 6-6"></path></svg>
+              </button>
+              <div id="freq-list" style="display:none">
+                <ul role="listbox" style="list-style:none;margin:6px 0 0;padding:6px;position:absolute;left:0;right:0;top:100%;z-index:20;background:#FFFFFF;border:1px solid rgba(74,52,35,.14);border-radius:14px;box-shadow:0 20px 44px rgba(74,52,35,.18);display:grid;gap:2px">
+                  
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Meio-dia" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>Meio-dia</span>
+                    </li>
+                  
+
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Avaliação comportamental" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>Avaliação comportamental</span>
+                    </li>
+                  
+
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="1–2 dias por semana" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>1–2 dias por semana</span>
+                    </li>
+                  
+
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Founder Flex — 3 dias — 8 vagas" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>Founder Flex — 3 dias — 8 vagas</span>
+                    </li>
+                  
+
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Founder 5 dias — 8 vagas" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>Founder 5 dias — 8 vagas</span>
+                    </li>
+                  
+
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Banho & tosquia" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>Banho &amp; tosquia</span>
+                    </li>
+                  
+
+                    <li role="option" aria-selected="false" data-act="pickFreq" data-val="Ajudem-me a escolher" style="display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#4A3423;cursor:pointer;background:transparent;transition:background .15s ease" class="vh11">
+                      <span aria-hidden="true" style="flex:none;width:16px;height:16px;display:grid;place-items:center;color:#C09A4F;opacity:0"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"></path></svg></span>
+                      <span>Ajudem-me a escolher</span>
+                    </li>
+                  
+                </ul>
+              </div>
+            </div>
+            <label style="display:block;margin-bottom:18px"><span data-i18n="form_msg" style="display:block;font-size:12.5px;letter-spacing:.02em;font-weight:600;color:rgba(74,52,35,.7);margin-bottom:5px">Mensagem</span><textarea name="mensagem" rows="2" style="width:100%;border:none;border-bottom:1.5px solid rgba(74,52,35,.22);background:transparent;padding:9px 2px;font-family:'Karla',sans-serif;font-size:15px;color:#4A3423;outline:none;resize:vertical;transition:border-color .2s" class="vf10"></textarea></label>
+            <label style="display:flex;gap:10px;align-items:flex-start;margin:0 0 18px;font-size:13px;color:rgba(74,52,35,.72);line-height:1.45;cursor:pointer">
+              <input type="checkbox" name="consent" required="" style="flex:none;width:17px;height:17px;margin-top:2px;accent-color:#C09A4F">
+              <span data-i18n="form_consent">Autorizo o tratamento dos meus dados para responder a este pedido, nos termos da <a href="privacidade.html" style="color:#6B4A32;font-weight:600">política de privacidade</a>.</span>
+            </label>
+            <div style="display:flex;gap:12px;flex-wrap:wrap">
+              <button type="submit" name="via" value="wa" style="flex:1;min-width:170px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 22px;border:none;border-radius:999px;font-family:'Karla',sans-serif;font-weight:700;font-size:14.5px;background:#4A3423;color:#FDFBF7;cursor:pointer;box-shadow:0 8px 24px rgba(74,52,35,.25);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh5">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.4 14.1c-.2.6-1.3 1.2-1.8 1.2s-1 .3-3.4-.7-3.9-3.4-4-3.6-.8-1.1-.8-2.1.5-1.5.7-1.7.4-.3.6-.3h.4c.2 0 .4 0 .5.4l.8 1.9c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6a7.4 7.4 0 0 0 1.4 1.7 6.7 6.7 0 0 0 2 1.2c.2.1.4.1.6-.1l.6-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.5.3a2 2 0 0 1 0 1Z"></path></svg>
+                <span data-i18n="form_send_wa">Enviar por WhatsApp</span>
+              </button>
+            </div>
+          </form>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ CONTACTO ============ -->
 <section id="contacto" data-screen-label="Contactos" style="padding:clamp(64px,9vw,96px) 0;background:#EFE7D8;text-align:center;position:relative;overflow:hidden">
   
@@ -744,7 +758,7 @@ a{color:#4A3423}a:hover{color:#6B4A32}
   <div data-reveal="" style="max-width:1120px;margin:0 auto;padding:0 24px;position:relative">
     <span style="font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:#C09A4F;font-weight:700;display:flex;align-items:center;gap:14px;justify-content:center"><span style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span><span data-i18n="cont_eyebrow">Venha conhecer-nos</span><span style="height:1px;width:48px;background:#D9BE8C;display:inline-block;flex:none"></span></span>
     <h2 data-i18n="cont_h2" style="font-family:'Playfair Display',serif;font-weight:500;line-height:1.12;font-size:clamp(30px,4vw,46px);margin:18px auto 14px;max-width:22ch">Pode encontrar-nos aqui</h2>
-    <p data-i18n="cont_p" style="max-width:52ch;margin:0 auto;color:rgba(74,52,35,.8)">Reserve a avaliação comportamental (BREVEMENTE) do seu cão ou esclareça qualquer dúvida, respondemos o mais rápido possível.</p>
+    <p data-i18n="cont_p" style="max-width:52ch;margin:0 auto;color:rgba(74,52,35,.8)">Reserve a avaliação comportamental do seu cão ou esclareça qualquer dúvida, respondemos o mais rápido possível.</p>
     <div style="display:flex;gap:14px;margin-top:36px;flex-wrap:wrap;justify-content:center">
       <a href="https://wa.me/351939471593?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20Vila%20Canina%20%F0%9F%90%BE" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;background:#4A3423;color:#FDFBF7;box-shadow:0 8px 24px rgba(74,52,35,.25);transition:transform .55s var(--spring),box-shadow .3s ease" class="vh5"><span data-i18n="cont_wa">Falar no WhatsApp</span></a>
       <a href="mailto:info@vilacanina.com" style="display:inline-flex;align-items:center;gap:10px;padding:15px 30px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;letter-spacing:.02em;border:1.5px solid #4A3423;color:#4A3423;transition:transform .55s var(--spring),background .3s ease" class="vh6">Info@vilacanina.com</a>
@@ -794,7 +808,7 @@ a{color:#4A3423}a:hover{color:#6B4A32}
 <!-- ============ BARRA CTA MOBILE ============ -->
 <div id="ctabar-wrap" style="display:none">
   <div data-mq="ctabar" style="position:fixed;bottom:0;left:0;right:0;z-index:56;background:#4A3423;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px calc(12px + env(safe-area-inset-bottom));box-shadow:0 -12px 32px rgba(74,52,35,.3);animation:vc-barup .7s var(--spring)">
-    <div style="color:#F6F1E7;font-size:13.5px;line-height:1.35"><strong data-i18n="bar_t" style="display:block;font-size:14.5px">Quero garantir a minha vaga</strong><span data-i18n="bar_s" style="opacity:.7">Founders · 16 vagas</span></div>
+    <div style="color:#F6F1E7;font-size:13.5px;line-height:1.35"><strong data-i18n="bar_t" style="display:block;font-size:14.5px">Quero garantir a minha vaga</strong><span data-i18n="bar_s" style="opacity:.7">Founders · 16 vagas · até 30 nov.</span></div>
     <a href="founders.html" style="flex:none;display:inline-flex;align-items:center;gap:8px;background:#C09A4F;color:#4A3423;border-radius:999px;padding:13px 22px;font-weight:700;font-size:14.5px;text-decoration:none">
       <span data-i18n="bar_cta">Ver vagas</span>
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13"></path><path d="M12 5l7 7-7 7"></path></svg>
@@ -808,6 +822,15 @@ a{color:#4A3423}a:hover{color:#6B4A32}
 </a>
 <script>
 const EN = {
+    tab_h3: 'Monthly plans: standard price vs Founders price',
+    tab_p: 'The Founders price stays the same while the plan is active, even if general prices go up.',
+    tab_c1: 'Plan', tab_c2: 'Standard', tab_c3: 'Founders', tab_c4: 'You save',
+    tab_d1: '1 day/week', tab_d2: '2 days/week', tab_d3: '3 days/week', tab_d4: '4 days/week', tab_d5: '5 days/week',
+    tab_d3_f: 'Founder Flex', tab_d5_f: 'Founder 5 days',
+    tab_cta: 'Lock in the Founders price',
+    tab_vagas: 'Only 16 spots, 8 per plan. Sign-ups until 30 November.',
+    found2_poupa: 'Save €16/month · €192/year',
+    found1_poupa: 'Save €21/month · €252/year',
     nav_servicos: 'Services',
     nav_galeria: 'Gallery',
     nav_grooming: 'Grooming',
@@ -831,7 +854,7 @@ const EN = {
     ps2_nota: 'The first meeting at your home, to get to know your pet and their routine, is free of charge.',
     ps_cta_b: 'Every home is different.',
     ps_cta_p: 'Tell us the dates, how many visits per day and whether there is more than one animal — we\'ll put together a tailored quote.',
-    ps_cta_btn: 'Request a quote<br>(COMING SOON)',
+    ps_cta_btn: 'Request a quote',
     nav_precos: 'Hours &amp; pricing',
     nav_inscricoes: 'Enrolment',
     nav_sobre: 'About us',
@@ -852,25 +875,28 @@ const EN = {
     foot_terms: 'Founders terms',
     foot_lr: 'Complaints book',
     hero_cta1: 'Secure a Founders spot',
-    hero_found_t: 'Founders Club · 16 spots',
+    hero_found_t: 'Founders Club',
+    hero_found_date: 'sign-ups until 30 Nov',
     hero_found_a: 'or',
     hero_found_mes: 'month',
-    hero_found_b: 'From <b>199€/month</b>: fixed price and a grooming discount while the plan is active. Subject to an approved behavioural assessment.',
-    hero_found_cta: 'See the spots',
-    hero_note_b: 'Opening soon.',
-    nav_cta: 'Book an assessment (COMING SOON)',
-    hero_cta2: 'Book an assessment<br>(COMING SOON)',
+    hero_found_b: 'from <b>199€/month</b>',
+    hero_found_cta: 'See spots →',
+    hero_cta1_tag: '16 spots',
+    hero_more_date: 'Sign-ups until 30 November',
+    hero_more: 'See Founders terms ↓',
+    hero_note_b: 'Opening 30 October',
+    nav_cta: 'Book an assessment',
+    hero_cta2: 'Book an assessment',
     hero_eyebrow: 'Daytime dog daycare · Portimão',
     hero_h1: 'The village where <em style="color:#6B4A32">every dog is king.</em>',
     hero_lead: 'Outdoor play in our outdoor parks, groups split by energy and temperament, and rest routines. Throughout the day, you can follow everything through the photos we share on our social media.',
     hero_cta2: 'How enrolment works',
-    hero_note: '<strong style="color:#4A3423">Opening soon.</strong> Limited Founders spots — 16 places for our first clients.',
+    hero_note: '<strong style="color:#4A3423">Opening 30 October.</strong> Limited Founders spots — 16 places for our first clients.',
     arch_h3: 'The village where every dog is king',
     arch_p: 'Outdoor park, socialisation by size and temperament, and an optional spa bath whenever you like.',
     arch_horario: 'Weekdays · 7:30am – 7pm',
     faixa_1: 'Mandatory behavioural assessment',
     faixa_2: '+200 m² of outdoor parks',
-    gal_soon: 'Coming soon',
     faixa_3: 'Photos of the day on social media',
     faixa_4: 'Grooming',
     serv_eyebrow: 'What we do',
@@ -887,7 +913,7 @@ const EN = {
     card3_p: 'Home visits: feeding, walks and company for your pet, with photos and a report at every visit.',
     gal_eyebrow: 'The village in pictures',
     gal_h2: 'Everyday moments.',
-    gal_intro: 'The village taking shape, with photos updated as construction moves along and the first <strong>furry residents</strong> arrive.',
+    gal_intro: 'Life in the village: our <strong>furry residents</strong> at play, at rest and being pampered.',
     passos_eyebrow: 'Daycare enrolment',
     passos_h2: 'Three steps to the first day.',
     passo1_h3: 'Behavioural assessment',
@@ -949,10 +975,11 @@ const EN = {
     groom_x3: 'You do not need to be a daycare client — grooming is open to everyone.',
     groom_combo_h: 'Daycare + grooming combo',
     groom_combo_p: 'With an active monthly plan you get a grooming discount — and the bath can happen on a day he is already here. Founders get −20% or −10%, forever.',
-    groom_cta: 'Ask for a grooming quote<br>(COMING SOON)',
+    groom_cta: 'Ask for a grooming quote',
     groom_nota: 'The price depends on size, coat type and coat condition — we tell you the exact amount before booking.',
-    found_eyebrow: 'Before opening',
-    found_h2: 'Founders Club — the first 16 dogs of the village.',
+    found_eyebrow: 'FOUNDERS CLUB SIGN-UPS',
+    found_date: 'Sign-ups until 30 November or until all 16 spots are taken',
+    found_h2: 'Founders Club — 16 spots with founder terms.',
     found_intro: 'For the owners who trust us from day one: conditions that will never come back.',
     found_grid5: 'Founder 5 days',
     found_gridflex: 'Founder Flex — 3 days',
@@ -971,7 +998,7 @@ const EN = {
     found2_li2: '<span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>−10% on grooming services*',
     found2_li4: '<span style="position:absolute;left:0;top:8px;width:14px;height:2px;background:#C09A4F"></span>Founders welcome kit',
     found_cta: 'I want to secure my spot',
-    found_disc: 'Spots are allocated in order of sign-up and confirmed after an approved behavioural assessment. Not combinable with other campaigns.<br>*Conditions apply while the plan is active.',
+    found_disc: 'Sign-ups until 30 November or until all 16 spots are taken. Spots are allocated in order of sign-up and confirmed after an approved behavioural assessment. Not combinable with other campaigns.<br>*Conditions apply while the plan is active.',
     sobre_arch_h3: '<br>',
     sobre_arch_p: 'You will know us by name — and we will know your dog by their quirks.',
     sobre_eyebrow: 'Who we are',
@@ -981,7 +1008,7 @@ const EN = {
     sobre_p3: 'Follow us on Instagram to watch the build, meet the team and see the village\'s first residents.',
     cont_eyebrow: 'Come meet us',
     cont_h2: 'You can find us here',
-    cont_p: 'Book your dog\'s behavioural assessment (COMING SOON) or ask us anything — we reply as quickly as possible.',
+    cont_p: 'Book your dog\'s behavioural assessment or ask us anything — we reply as quickly as possible.',
     cont_wa: 'Chat on WhatsApp',
     foot_p: 'Daytime dog daycare and spa in Portimão. No overnights — just days well spent.',
     foot_h4a: 'Where we are',
@@ -1025,7 +1052,7 @@ const EN = {
     cont_maps: 'View on Google Maps',
     foot_mapa: 'View on the map',
     bar_t: 'I want to secure my spot',
-    bar_s: 'Founders · 16 spots',
+    bar_s: 'Founders · 16 spots · until 30 Nov',
     bar_cta: 'See spots',
   }
   const FAQ_PT = [
