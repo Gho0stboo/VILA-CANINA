@@ -3,3 +3,4 @@ Allow: /
 Disallow: /founders.html
 
 Sitemap: https://vilacanina.com/sitemap.xml
+# atualizado
